@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de course</title>
+    <script src="script.js"></script>
+    <style>@import url("style.css");</style>
+</head>
+<body>
+    <header>
+
+        <!-- Bannière d'erreur -->
+        <div id="errorBanner" class="errorBanner"></div>
+
+        <h1 class="title">Gestionnaire de course</h1>
+
+        <form class="addItemForm" id="addItemForm">
+            <div class="inputContainer">
+                <input type="text" id="itemName" placeholder="Nom de l'article">
+                <input type="number" id="itemQuantity" placeholder="Quantité" style="width: 70px;">
+            </div>
+            <button type="submit" id="addItemButton" class="addItemButton">Ajouter</button>
+        </form>
+    
+        <div style="padding: 7px;">
+            <li class="itemHeader">
+                <span class="itemsName">Nom de l'article</span>
+                <span class="itemsQuantity">Quantité</span>
+            </li>
+            <div id="itemList" class="itemList">
+            </div>
+        </div>
+
+        <button type="button" onclick="clearList()" id="clearListButton" class="clearListButton">Vider la liste</button>
+        
+    </header>
+</body>
+</html>
