@@ -66,13 +66,12 @@
 .itemList li {
     display: flex;
     list-style-type: none;
-    padding-left: 7px;
+    margin-right: 1.7rem;
 }
 
 .itemList li span {
     border: 1px solid #ccc;
     padding: 0.5rem;
-    width: 100%;
 }
 
 .itemList li .itemsQuantity {
@@ -106,4 +105,17 @@
     justify-self: center;
     color: #FFFFFF;
     border-radius: 4px;
+}
+
+.elementsQuantity {
+    width: 60px;
+}
+
+.elementsName {
+    width: 100%;
+}
+
+.itemCheckbox {
+    margin-right: 0.5rem;
+    width: 16px;
 }
